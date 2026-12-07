@@ -1,0 +1,12 @@
+{
+  "id": "./index.html",
+  "name": "FORM — Running Plan",
+  "short_name": "FORM",
+  "description": "A running plan and daily workout tracker.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101112",
+  "theme_color": "#101112",
+  "icons": [{ "src": "./app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
